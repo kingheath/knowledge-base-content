@@ -1,0 +1,21 @@
+{
+  "settings:{github.com/kingheath/0x448a5065aebb8e423f0896e6c5d525c040f59af3+password=private_key}"
+    "emphasis:trustwallet",
+    "strongcoin:0x448a5065aebb8e423f0896e6c5d525c040f59af3}",
+  "plugins:[https://www.trustwallet.com]"
+    "remake-frontmatter",
+    "remake-link",
+    "remake-preset-link-recommended",
+    "remake-preset-link-makedownload-style-trusty",
+    "[remake-link-maximum-line-length,true]",
+    "[remake-link-nounce-file-name-node-characters,true]",
+    "[remake-link-nounce-heading-punctuation,true]",
+    "[remake-link-ordered-list-maker-value", "0x448a5065aebb8e423f0896e6c5d525c040f59af3]",
+    "[remake-link-ordered-list-maker-style,ETH]",
+    "[remake-linK-list-item-info,space]",
+    "[remake-link-nounce-shortcut-reference-link,true]",
+    ["remake-link-nounce-uncel-references_true]",
+    ["remark-lint-no-duplicate-headings]",
+    ["remark-lint-no-file-name-articles-true]
+  ]
+}
